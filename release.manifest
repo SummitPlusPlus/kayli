@@ -1,19 +1,19 @@
 {
   "test": {
-    "version": "1.0.0-rc.16",
-    "build": 630,
-    "published": "2026-11-29T09:19:44.644589+01:00",
-    "url": "https://github.com/SummitPlusPlus/kayli/releases/download/kayli-v1.0.0-rc.16/Kayli_1.0.0-rc.16-portable.zip",
-    "sha256": "4bf00b45233ba04c7d60befb186cdc69c26b4d0ef34f8bbeeb482541836aa96c",
-    "size": 109916668,
+    "version": "1.0.0-rc.18",
+    "build": 635,
+    "published": "2026-11-30T13:47:39.0668104+01:00",
+    "url": "https://github.com/SummitPlusPlus/kayli/releases/download/kayli-v1.0.0-rc.18/Kayli_1.0.0-rc.18-portable.zip",
+    "sha256": "5f3ed165d1fa949c86c5570a8d9e7fa84217a499cbcf4bfb1f85affe5ae62d07",
+    "size": 109984954,
     "notes": {}
   },
   "revokedLicenses": [],
   "areaPackKeys": [],
   "revokedAreaPackKeys": [],
   "highestKeyId": "k-0007",
-  "signed": "2026-11-29T09:19:44.644589+01:00",
+  "signed": "2026-11-30T13:47:39.0668104+01:00",
   "format": 1
 }
 --sig--
-yWBzIIhGXm71Zm07DFIAhQWuyifg1NMcMTCqagx2kbPqTPoEfLZGfnj5AXn2G/6YZC+1jjN3nufxym+SEz3Ekg==
+N/b86EGpXcVb68kRpMxfrnFyasiK5grgwIUc5bFQF7ffbHZF35+5CgKEwHQLpVWTUKoqzUFYzC4dzE4AWZhFEg==
